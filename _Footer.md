@@ -1,0 +1,1 @@
+The best part about this app is that it has only one activity.
